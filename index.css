@@ -1,0 +1,191 @@
+body{
+    padding: 0%;
+    margin: 0%;
+    height: 100%;
+    width: 100%;
+    /* background-color: green; */
+}
+.container_of_header{
+    background-color: red;
+    width: 100vw;
+    height: 130px;
+    display: flex;
+}
+.container_of_div_data{
+    background-color: bisque;
+    width: 99vw;
+    height: 125px;
+    margin-left: 13px;
+    margin-top: 2.5px;
+    display: flex;
+}
+.logo_of_NEiwesT{
+    width: 30%;
+    height: 100%;
+    background-color: rgb(31, 31, 96);
+    display: flex;
+} 
+#logo_of_size{
+    height: 60%;
+    width: 100%;
+
+}     
+.logo_of{
+    width: 75%;
+    height: 75%;
+    background-color: rgb(124, 124, 136);
+}
+
+.blank{
+    width: 50%;
+    height: 100%;
+    background-color: rgb(144, 150, 148);
+}
+/* customer_of_Help_line_number */
+.customer_of_Help_line_number{
+    width: 15%;
+    height: 100%;
+    background-color: rgb(45, 170, 29);
+}
+.customer_of_Help_line{
+    width: 100%;
+    height: 75%;
+    background-color: rgb(124, 124, 136);
+    display: flex;
+}
+.calling_icon{
+    width: 100%;
+    height: 100%;
+}
+.customer_of-1{
+    width: 30%;
+    height: 100%;
+}
+.customer_of-2{
+    width: 70%;
+    height: 100%;
+}
+
+/* login_area_of_NEiwesT */
+.login_area_of_NEiwesT{
+    width: 15%;
+    height: 100%;
+    background-color: rgb(26, 126, 66);
+}
+.login_area{
+    width: 100%;
+    height: 75%;
+    display: flex;
+    background-color: rgb(124, 124, 136);
+}
+.login_area-1{
+    width: 70%;
+    height:100%;
+}
+.login_area-2{
+    font-size: 20px;
+}
+.SignUp_png{
+    width: 100%;
+    height: 100%;
+}
+/* start search area */
+.search_area_container_bar{
+    background-color: yellow;
+    height: 300px;
+    width: 100%;
+    /* border-radius: 15px; */
+    /* display: flex; */
+}
+.search_container{
+ display: flex;
+}
+.search_container-one{
+    background-color: rgb(53, 53, 45);
+    height: 300px;
+    width: 25%;
+}
+.search_container-two{
+    background-color: rgb(41, 112, 206);
+    height: 300px;
+    width: 75%;
+}
+.search_area_of_NEiwesT{
+    width: 96%;
+    height: 100px;
+    background-color: blanchedalmond;
+    margin-top: 80px;
+    margin-left: 2%;
+    display: flex;
+    border-radius: 20px;
+}
+.NEiwesT_area_of_input{
+    width: 20%;
+    height: 90%;
+    background-color: blueviolet;
+    border-radius: 40px;
+}
+.NEiwesT_area_of_near_by{
+    width: 10%;
+    height: 90%;
+    background-color: rgb(123, 112, 133);
+     border-radius: 40px;
+}
+.NEiwesT_area_of_type_of{
+    width: 14%;
+    height: 90%; 
+    background-color: rgb(106, 9, 197);
+    border-radius: 40px;
+
+}
+.NEiwesT_area_of_check_in{
+    width: 17%;
+    height: 90%; 
+    background-color: rgb(123, 112, 133);
+     border-radius: 40px;
+}
+.NEiwesT_area_of_check_out{
+    width: 17%;
+    height: 90%;
+    background-color: rgb(123, 112, 133);
+     border-radius: 40px;
+}
+.NEiwesT_total_number_of_member{
+    width: 10%;
+    height: 90%;
+    background-color: rgb(123, 112, 133);
+     border-radius: 40px;
+}
+.NEiwesT_of_search_button{
+    width: 13%;
+    height: 90%;
+    background-color: rgb(123, 112, 133);
+     border-radius: 40px;
+}
+.hotel_area-container_of_NEiwesT{
+    width: 100%;
+    height: 260px;
+    /* background-color: red; */
+}
+.hotel_rooms{
+    width: 20%;
+    height: 260px;
+    display: flex;
+    flex-direction: row0;
+}
+.hotel_area_photo{
+    width: 100%;
+    height: 98%;
+    background-size: cover;
+    margin: 2px;
+    border-radius: 10%;
+
+}
+.hello1{
+    margin-top: 15px;
+    margin-left: 9px;
+    border-radius: 10px;
+    height: 55px;
+    width: 90%;
+    font-size: 20px;
+}
